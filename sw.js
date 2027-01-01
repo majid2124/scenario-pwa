@@ -1,4 +1,4 @@
-const CACHE_NAME = 'scenario-builder-offline-v1';
+const CACHE_NAME = 'scenario-builder-1798811897';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.png'];
 
 self.addEventListener('install', e => {
